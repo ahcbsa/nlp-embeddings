@@ -1,0 +1,31 @@
+# Cache directories
+embedding_cache/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+*.checkpoint.ipynb
+
+# Envs
+.env
+.venv
+venv/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (large files)
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Log files
+*.log
+logs/
